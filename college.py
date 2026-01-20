@@ -25,6 +25,15 @@ class College:
             )
 
 
+# 🔹 Login-related code (ADD / MODIFY HERE)
+def login(username, password):
+    if username == "admin" and password == "admin123":
+        print("Login successful")
+    else:
+        print("Invalid credentials")
+
+
+# 🔹 Main execution
 if __name__ == "__main__":
     college = College("ABC College")
 
@@ -33,9 +42,5 @@ if __name__ == "__main__":
 
     college.display_students()
 
-##. Add Login-Related Code
-def login(username, password):
-    if username == "admin" and password == "admin123":
-        print("Login successful")
-    else:
-        print("Invalid credentials")
+    # Calling login function (optional)
+    login("admin", "admin123")
