@@ -32,3 +32,10 @@ if __name__ == "__main__":
     college.add_student("Priya", 102, "Electronics", "priya@gmail.com")
 
     college.display_students()
+
+##. Add Login-Related Code
+def login(username, password):
+    if username == "admin" and password == "admin123":
+        print("Login successful")
+    else:
+        print("Invalid credentials")
